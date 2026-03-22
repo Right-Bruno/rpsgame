@@ -10,6 +10,8 @@ function playRPSGame(rounds=5)
 	let userWonRounds = 0;
 
 	let computerChoice = getComputerChoice();
+	let userChoice = getUserChoice();
+
 
 	console.log("Winner is ", winner);
 
@@ -19,15 +21,14 @@ function playRPSGame(rounds=5)
  * Generate Random Non-zero digit or Integer Number [1, 9]
  */
 function getRandomDigit() {
-	let randomNumber = Math.random()
-	let randomDigit = parseInt(randomNumber * 10)
-	console.log(randomDigit)
+	let randomNumber = Math.random();
+	let randomDigit = parseInt(randomNumber * 10);
 
 	if (0 < randomDigit && randomDigit < 10) {
-		return randomDigit
+		return randomDigit;
 	} else
 	{
-		getRandomDigit()
+		getRandomDigit();
 	}
 }
 
@@ -36,7 +37,7 @@ function getRandomDigit() {
  */
 function getComputerChoice()
 {
-	randomDigit = getRandomDigit()
+	randomDigit = getRandomDigit();
 
 	if (randomNumber < 4)
 	{
@@ -48,6 +49,13 @@ function getComputerChoice()
 	{
 		return "scissors";
 	}
+}
+
+function getUserChoice()
+{
+	userChoice = prompt("What's your play? rock, papper or scissors?! ");
+
+	return userChoice;
 }
 
 let play = playRPSGame
