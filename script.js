@@ -16,7 +16,7 @@ function playRPSGame(rounds=5)
 
 		let roundWinner = getRoundWinner(userChoice, computerChoice);
 
-		if (roundWinner === "none")
+		if (roundWinner === "none" || roundWinner === undefined)
 		{
 			rounds++;
 		} else if (roundWinner === "user")
