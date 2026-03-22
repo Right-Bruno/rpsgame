@@ -9,12 +9,15 @@ function playRPSGame(rounds=5)
 	let computerWonRounds = 0;
 	let userWonRounds = 0;
 
-	for (rounds < 5, rounds--)
+	while (rounds > 0)
 	{
 		let computerChoice = getComputerChoice();
 		let userChoice = getUserChoice();
 
-		let roundWinner = getRoundWinner(userChoice, computerChoice)
+		let roundWinner = getRoundWinner(userChoice, computerChoice);
+
+		console.log("Round Winner is ", roundWinner);
+		rounds--;
 	}
 
 
@@ -97,7 +100,7 @@ function getRoundWinner(userChoice, computerChoice)
 			return "computer";
 		} else
 		{
-			return "user"
+			return "user";
 		}
 	}
 }
