@@ -29,47 +29,47 @@ g. Publish the Webpage
 
 Javascript Code and Functions
 -----------------------------
-a. Declare a Function playGame
+a. Declare a Function playRPSGame
     * Initialize rounds variable to 5
-    * Initialize compWonRounds variable to 0
+    * Initialize computerWonRounds variable to 0
     * Initialize userWonRounds variable to 0
     * Initialize winner variable to empty string
     * FOR rounds greater than 0
 	- Generate a random non-zero digit integer number
 	- Store Generated Number in randNum
 	- Initialize roundWinner variable to store the Round Winner
-	- Initialize compChoice to Empty String, store computer's choice
+	- Initialize computerChoice to Empty String, store computer's choice
 	- Initialize userChoice to Empty string, store user's choice 
 	- If
-		i. randNum is less than 4, compSide is "rock"
-		ii. randNum less than 7, CompSide is "papper"
-		iii. else, compSide is "scissors"
+		i. randNum is less than 4, computerSide is "rock"
+		ii. randNum less than 7, ComputerSide is "papper"
+		iii. else, computerSide is "scissors"
 	- End if
 	- Get User Choice and Store in userChoice
 	- If
-		i. userChoice equals to compChoice,
+		i. userChoice equals to computerChoice,
 			> Print "This is a Tie!!!"
 			> Repeat the Round
 		ii. userChoice is "rock"
-			> if compChoice is "papper",
+			> if computerChoice is "papper",
 				~ print Computer is the Round winner
-				~ increment compWonRounds by 1
+				~ increment computerWonRounds by 1
 			> else,
 				~ print User is the Round winner
 				~ increment userWonRounds by 1
 			> End IF
 		iii. userChoice is "papper",
-			> if compChoice is "scissors",
+			> if computerChoice is "scissors",
 				~ Computer is the Round winner
-				~ increment compWonRounds by 1
+				~ increment computerWonRounds by 1
 			>else,
 				~ User is the Round winner
 				~ increment userWonRounds by 1
 			> End IF
 		iv. userChoice is "scissors",
-			> if compChoice is "rock",
+			> if computerChoice is "rock",
 				~ Computer is the Round winner
-				~ increment compWonRounds by 1
+				~ increment computerWonRounds by 1
 			> else,
 				~ User is the Round winner
 				~ increment userWonRounds by 1
