@@ -45,12 +45,12 @@ function getRandomDigit() {
  */
 function getComputerChoice()
 {
-	randomDigit = getRandomDigit();
+	let randomDigit = getRandomDigit();
 
-	if (randomNumber < 4)
+	if (randomDigit < 4)
 	{
 		return "rock";
-	} else if (randomNumber < 7)
+	} else if (randomDigit < 7)
 	{
 		return "papper";
 	} else
