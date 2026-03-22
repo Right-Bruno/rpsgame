@@ -16,11 +16,28 @@ function playRPSGame(rounds=5)
 
 		let roundWinner = getRoundWinner(userChoice, computerChoice);
 
+		if (roundWinner === "none")
+		{
+			rounds++;
+		} else if (roundWinner === "user")
+		{
+			userWonRounds++;
+		} else if (roundWinner === "computer")
+		{
+			computerWonRounds++;
+		}
+
 		console.log("Round Winner is ", roundWinner);
 		rounds--;
 	}
 
-
+	if (userWonRounds > computerWonRounds)
+	{
+		winner = "User"
+	} else
+	{
+		winner = "Computer"
+	}
 	console.log("Winner is ", winner);
 
 }
