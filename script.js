@@ -9,6 +9,8 @@ function playRPSGame(rounds=5)
 	let computerWonRounds = 0;
 	let userWonRounds = 0;
 
+	let computerChoice = getComputerChoice();
+
 	console.log("Winner is ", winner);
 
 }
@@ -29,5 +31,23 @@ function getRandomDigit() {
 	}
 }
 
+/*
+ * Record Computer Choice That is Randomly Generated.
+ */
+function getComputerChoice()
+{
+	randomDigit = getRandomDigit()
+
+	if (randomNumber < 4)
+	{
+		return "rock";
+	} else if (randomNumber < 7)
+	{
+		return "papper";
+	} else
+	{
+		return "scissors";
+	}
+}
 
 let play = playRPSGame
