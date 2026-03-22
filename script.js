@@ -14,6 +14,7 @@ function playRPSGame(rounds=5)
 		let computerChoice = getComputerChoice();
 		let userChoice = getUserChoice();
 
+		let roundWinner = getRoundWinner(userChoice, computerChoice)
 	}
 
 
@@ -60,6 +61,45 @@ function getUserChoice()
 	userChoice = prompt("What's your play? rock, papper or scissors?! ");
 
 	return userChoice;
+}
+
+/*
+ * Analyse user and Computer choice and Determine the winner
+ */
+function getRoundWinner(userChoice, computerChoice)
+{
+	if (userChoice === computerChoice)
+	{
+		return "none";
+	} else if (userChoice === "rock")
+	{
+		if (computerChoice === "papper")
+		{
+			return "computer";
+		} else
+		{
+			return "user";
+
+		}
+	} else if (userChoice === "papper")
+	{
+		if (computerChoice === "scissors")
+		{
+			return "computer";
+		} else
+		{
+			return "user";
+		}
+	} else if (userChoice === "scissors")
+	{
+		if (computerChoice === "rock")
+		{
+			return "computer";
+		} else
+		{
+			return "user"
+		}
+	}
 }
 
 let play = playRPSGame
